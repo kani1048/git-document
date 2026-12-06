@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "git-document",
+  "version": "0.1.0",
+  "description": "Git の独立した文書履歴を管理するスキルとツール"
+}
